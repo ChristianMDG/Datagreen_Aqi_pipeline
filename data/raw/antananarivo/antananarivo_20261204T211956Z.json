@@ -1,0 +1,33 @@
+{
+  "city_id": "antananarivo",
+  "city_name": "Antananarivo",
+  "country": "MG",
+  "latitude": -18.8792,
+  "longitude": 47.5079,
+  "collected_at_utc": "2026-12-04T21:19:56.722963+00:00",
+  "source": "openweathermap_air_pollution_current",
+  "raw_response": {
+    "coord": {
+      "lon": 47.5079,
+      "lat": -18.8792
+    },
+    "list": [
+      {
+        "main": {
+          "aqi": 1
+        },
+        "components": {
+          "co": 192.82,
+          "no": 0,
+          "no2": 1.44,
+          "o3": 15.87,
+          "so2": 0.18,
+          "pm2_5": 4.13,
+          "pm10": 6.09,
+          "nh3": 1.09
+        },
+        "dt": 1796419196
+      }
+    ]
+  }
+}
