@@ -1,0 +1,33 @@
+{
+  "city_id": "paris",
+  "city_name": "Paris",
+  "country": "FR",
+  "latitude": 48.8566,
+  "longitude": 2.3522,
+  "collected_at_utc": "2026-12-05T12:53:04.146593+00:00",
+  "source": "openweathermap_air_pollution_current",
+  "raw_response": {
+    "coord": {
+      "lon": 2.3514,
+      "lat": 48.8575
+    },
+    "list": [
+      {
+        "main": {
+          "aqi": 2
+        },
+        "components": {
+          "co": 275.13,
+          "no": 0.42,
+          "no2": 14.13,
+          "o3": 49.25,
+          "so2": 1.35,
+          "pm2_5": 12.56,
+          "pm10": 16.07,
+          "nh3": 0.15
+        },
+        "dt": 1796474913
+      }
+    ]
+  }
+}
