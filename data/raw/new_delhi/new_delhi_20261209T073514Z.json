@@ -1,0 +1,33 @@
+{
+  "city_id": "new_delhi",
+  "city_name": "New Delhi",
+  "country": "IN",
+  "latitude": 28.6139,
+  "longitude": 77.209,
+  "collected_at_utc": "2026-12-09T07:35:14.524408+00:00",
+  "source": "openweathermap_air_pollution_current",
+  "raw_response": {
+    "coord": {
+      "lon": 77.209,
+      "lat": 28.6139
+    },
+    "list": [
+      {
+        "main": {
+          "aqi": 3
+        },
+        "components": {
+          "co": 473.28,
+          "no": 0.66,
+          "no2": 4.51,
+          "o3": 119.74,
+          "so2": 3.24,
+          "pm2_5": 48.12,
+          "pm10": 65.9,
+          "nh3": 1.95
+        },
+        "dt": 1796801235
+      }
+    ]
+  }
+}
