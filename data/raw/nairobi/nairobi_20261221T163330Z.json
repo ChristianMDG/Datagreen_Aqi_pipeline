@@ -1,0 +1,33 @@
+{
+  "city_id": "nairobi",
+  "city_name": "Nairobi",
+  "country": "KE",
+  "latitude": -1.2921,
+  "longitude": 36.8219,
+  "collected_at_utc": "2026-12-21T16:33:30.029924+00:00",
+  "source": "openweathermap_air_pollution_current",
+  "raw_response": {
+    "coord": {
+      "lon": 36.8219,
+      "lat": -1.2921
+    },
+    "list": [
+      {
+        "main": {
+          "aqi": 1
+        },
+        "components": {
+          "co": 128.71,
+          "no": 0,
+          "no2": 0.26,
+          "o3": 51.84,
+          "so2": 0.15,
+          "pm2_5": 3.21,
+          "pm10": 5.96,
+          "nh3": 0.42
+        },
+        "dt": 1797870439
+      }
+    ]
+  }
+}
